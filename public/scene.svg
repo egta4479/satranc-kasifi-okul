@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260">
+<defs>
+<linearGradient id="i"><stop stop-color="#fff"/><stop offset=".68" stop-color="#fff8de"/><stop offset="1" stop-color="#e6cda3"/></linearGradient>
+<linearGradient id="d"><stop stop-color="#175755"/><stop offset=".7" stop-color="#0b353a"/><stop offset="1" stop-color="#06232b"/></linearGradient>
+<pattern id="c" width="118" height="48" patternUnits="userSpaceOnUse"><path fill="#fff6d9" d="M0 0h118v48H0z"/><path fill="#468877" d="M0 0h59v24H0zM59 24h59v24H59z"/></pattern>
+</defs>
+<circle cx="312" cy="147" r="120" fill="#f9d579"/>
+<path fill="#9ad9b7" d="M3 260Q87 116 212 172T520 70V260"/>
+<path fill="#63b79b" d="M40 260Q200 147 302 198T520 118V260"/>
+<path fill="url(#c)" transform="matrix(1 -.08 .64 1 -100 0)" d="M35 195h490v120H35Z"/>
+<ellipse cx="353" cy="204" rx="82" ry="12" fill="#17483a" opacity=".3"/>
+<g fill="url(#d)" stroke="#062d30" stroke-width="2">
+<path d="M360 27h13v13h13v12h-13v19h-13V52h-13V40h13Z"/>
+<path d="M345 99Q294 47 366 67Q440 47 388 99Z"/>
+<path d="M347 103h38q-1 42 22 66h-83q23-24 23-66"/>
+<rect x="337" y="94" width="58" height="13" rx="6"/>
+<rect x="318" y="165" width="96" height="16" rx="8"/>
+<rect x="311" y="180" width="110" height="23" rx="9"/></g>
+<path d="M336 76l9 12m9 27q-1 27-13 41m-18 32h49" stroke="#579388" stroke-width="5" stroke-linecap="round" fill="none"/>
+<ellipse cx="230" cy="227" rx="95" ry="14" fill="#17483a" opacity=".34"/>
+<g fill="url(#i)" stroke="#9c855a" stroke-width="2">
+<path d="M168 190q0-39 50-66l-4-15-48 29-20-22 51-60-2-28 25 18q84 16 71 144Z"/>
+<rect x="159" y="184" width="140" height="18" rx="9"/><rect x="151" y="201" width="156" height="24" rx="9"/></g>
+<path d="M225 53q70 25 59 125h-25q18-72-34-125" fill="#cba978"/>
+<path d="M173 131l44-29 12-16-7 27-3-4z" fill="#bb9962"/><circle cx="199" cy="79" r="5" fill="#183f38"/><path d="M101 68l4 14 14 4-14 4-4 14-4-14-14-4 14-4zm349 25 4 12 12 4-12 4-4 12-4-12-12-4 12-4zM290 24l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="white"/>
+</svg>
