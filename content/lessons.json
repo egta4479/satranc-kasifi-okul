@@ -1,0 +1,1015 @@
+[
+ [
+  "At çatalı",
+  "4k3/1q6/8/8/2N5/8/8/6K1 w - - 0 1",
+  "c4d6 e8f8 d6b7",
+  "At aynı anda iki taşı tehdit edebilir. Siyah şah ile vezirin yerlerine dikkat et.",
+  "At şah çekti. Aynı anda veziri de tehdit ediyor. Buna çatal diyoruz.",
+  "Şah kaçtı. Şimdi atın öteki hedefi hangisi?",
+  "At veziri aldı. Önce şah çektiğimiz için rakibin vezirini kurtaracak zamanı kalmadı."
+ ],
+ [
+  "Kalenin yolu",
+  "6k1/8/8/8/8/8/8/R5K1 w - - 0 1",
+  "a1a6 g8f8 a6a7",
+  "Kale düz gider. Onu altıncı sıraya çıkarıp siyah şaha yaklaşalım.",
+  "Kale artık altıncı sırayı tutuyor. Siyah şah o sıraya inemez.",
+  "Şah yana gitti. Kaleyi bir kare daha ilerletirsek ne olur?",
+  "Kale yedinci sırayı kapattı. Siyah şah artık son sıradan çıkamaz. Şimdi beyaz şahı yardıma getirebiliriz."
+ ],
+ [
+  "Filin açmazı",
+  "4k3/8/2n5/8/8/8/8/5BK1 w - - 0 1",
+  "f1b5 e8f8 b5c6",
+  "Siyah at ile şah aynı çaprazda. Filimizi bu çapraza yerleştirelim.",
+  "At yerinden oynarsa şah açıkta kalır. Bu yüzden at şu anda kıpırdayamaz.",
+  "Şah çaprazdan çıktı. Açmaz bitti ama at hâlâ korunmuyor.",
+  "Fil atı aldı. Açmazı fark etmek kadar, açmazın ne zaman bittiğini görmek de önemli."
+ ],
+ [
+  "Piyon nasıl alır?",
+  "7k/8/8/8/3p4/8/4P3/K7 w - - 0 1",
+  "e2e3 h8g8 e3d4",
+  "Piyon düz ilerler, taşı çapraz alır. Beyaz piyonu bir kare sürelim.",
+  "İki piyon birbirini tehdit ediyor. Siyah piyon isterse bizim piyonu alabilir.",
+  "Siyah şahını oynadı. Piyonunla hangi taşı alabilirsin?",
+  "Beyaz piyon çapraz gidip siyah piyonu aldı. Alacağı bir taş yoksa bu şekilde ilerleyemez."
+ ],
+ [
+  "Merkeze ilk adım",
+  "start",
+  "e2e4 e7e5 g1f3",
+  "Tahtanın ortasındaki dört kareye merkez diyoruz. Önce bir piyonla merkeze yerleşelim.",
+  "Bu hamleyle hem filin hem de vezirin yolu açıldı. Şimdi siyahın cevabına bakalım.",
+  "Siyah da merkeze bir piyon sürdü. Hem bir taşımızı oyuna sokup hem de bu piyona saldırabilir miyiz?",
+  "Atımız oyuna katıldı ve siyah piyonu tehdit etti. Tek hamleyle iki iş yaptık."
+ ],
+ [
+  "Kısa rok",
+  "4k3/7p/8/8/8/8/8/4K2R w K - 0 1",
+  "e1g1 h7h6 f1e1",
+  "Şahımız ve kalemiz henüz oynamadı. Araları boş. Şahımız tehdit altında değil ve geçeceği kareler güvenli.",
+  "Kısa rok yaptık. Şah iki kare ilerledi. Kale de şahın öteki yanına geçti.",
+  "Siyah bir piyon sürdü. Biz de kalemizi açık bir sütuna taşıyalım.",
+  "Kalemiz açık sütundan şah çekti. Rok hem şahı korumamıza hem de kaleyi oyuna sokmamıza yardım etti."
+ ],
+ [
+  "Şahı perdele",
+  "4r2k/8/8/8/8/8/8/3BK3 w - - 0 1",
+  "d1e2 h8g7 e1f2",
+  "Siyah kale şah çekiyor. Şahı kaçırmadan bu tehdidi nasıl durdurabiliriz?",
+  "Fil araya girdi. Kale artık şahı göremiyor. Ama şimdi filimiz açmazda.",
+  "Siyah şah yaklaştı. Bizim şahımız da kalenin karşısından çıkabilir.",
+  "Şah güvenli bir kareye geçti. Filimiz artık serbestçe oynayabilir."
+ ],
+ [
+  "Çifte şah",
+  "4k3/8/8/8/4B3/8/8/4R1K1 w - - 0 1",
+  "e4c6 e8f8 e1e8",
+  "Beyaz kalenin önündeki fili görüyor musun? Fil çekilirse kalenin yolu açılır.",
+  "Fil çekilince kalemiz şah çekti. Üstelik fil de aynı anda şah çekiyor. Buna çifte şah diyoruz.",
+  "Siyah şah yana kaçtı. Filimizin koruduğu son kareye bakalım.",
+  "Kale şah çekiyor. Siyah şah kaleyi alamaz çünkü filimiz onu koruyor."
+ ],
+ [
+  "Piyonun terfisi",
+  "7k/1P6/8/8/8/8/8/6K1 w - - 0 1",
+  "b7b8q h8g7 b8e5",
+  "Beyaz piyon son sıraya bir adım uzakta. Oraya ulaştığında yeni bir taş seçeceğiz.",
+  "Piyon vezire dönüştü ve şah çekti. Dilersen kale, fil ya da at da seçebilirsin.",
+  "Siyah şah kaçtı. Yeni vezirimizle bu kez çaprazdan şah çekelim.",
+  "Vezir hem düz hem çapraz hareket eder. Bu kez siyah şahı çaprazdan tehdit ediyor."
+ ],
+ [
+  "Şiş taktiği",
+  "7q/8/5k2/8/8/8/8/2B3K1 w - - 0 1",
+  "c1b2 f6e6 b2h8",
+  "Siyah şahın arkasındaki veziri görüyor musun? Filimizle ikisini aynı çizgiye alalım.",
+  "Fil şah çekti. Siyah şah çekilince arkasındaki vezir açıkta kalacak.",
+  "Şah yolumuzdan çekildi. Fil şimdi hangi taşı alabilir?",
+  "Veziri kazandık. Öndeki değerli taş çekilince arkasındaki taşı almaya şiş taktiği diyoruz."
+ ],
+ [
+  "Geçerken alma",
+  "7k/3p4/8/4P3/8/8/8/K7 b - - 0 1",
+  "d7d5 e5d6 h8g7",
+  "Siyah piyon ilk hamlesinde iki kare ilerleyerek beyaz piyonun yanına gelecek.",
+  "Şimdi özel bir hakkımız var. Siyah piyonu sanki tek kare ilerlemiş gibi alabiliriz.",
+  "Beyaz piyon çapraz ilerledi. Yanındaki siyah piyon tahtadan kalktı. Buna geçerken alma denir.",
+  "Bu hakkı hemen kullanmalısın. Araya başka bir hamle girerse fırsat kaçar."
+ ],
+ [
+  "Son sıra matı",
+  "6k1/5ppp/8/8/8/8/8/R5K1 w - - 0 1",
+  "a1a8",
+  "Siyah şah kendi piyonlarının arkasında sıkışmış. Kalemiz son sıraya ulaşırsa ne olur?",
+  "Şah mat! Kale son sırayı tutuyor. Siyah şahın önündeki piyonlar da kaçış yolunu kapatıyor."
+ ],
+ [
+  "İtalyan Açılışı",
+  "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+  "g1f3 b8c6 f1c4 f8c5",
+  "İki taraf da merkeze birer piyon sürdü. Şimdi atların ve fillerin hangi kareleri seçtiğine bak.",
+  "g1 karesindeki at f3 karesine gidiyor.",
+  "b8 karesindeki at c6 karesine gidiyor.",
+  "f1 karesindeki fil c4 karesine gidiyor.",
+  "f8 karesindeki fil c5 karesine gidiyor. İki fil de rakip şahın yanındaki zayıf piyona bakıyor. Şimdi şahımızı nasıl koruyabiliriz?"
+ ],
+ [
+  "İspanyol Açılışı",
+  "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3",
+  "f1b5 g8f6 e1g1",
+  "Beyaz fil siyah atı hedef alacak. Bu atın hangi piyonu koruduğunu bulabilir misin?",
+  "f1 karesindeki fil b5 karesine gidiyor. Şimdi c6 karesindeki taş tehdit altında.",
+  "g8 karesindeki at f6 karesine gidiyor.",
+  "Kısa rok yapıyor. Fil atı sıkıştırıyor. Beyaz, şahını güvene almak için kısa rok yaptı."
+ ],
+ [
+  "İskoç Açılışı",
+  "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3",
+  "d2d4 e5d4 f3d4 f8c5",
+  "Merkezin tam ortasındaki piyonu oynatalım. Bakalım hangi taşların yolu açılacak.",
+  "d2 karesindeki piyon d4 karesine gidiyor.",
+  "e5 karesindeki piyon d4 karesindeki piyonu alıyor.",
+  "f3 karesindeki at d4 karesindeki piyonu alıyor. Şimdi c6 karesindeki taş tehdit altında.",
+  "f8 karesindeki fil c5 karesine gidiyor. Merkez açıldı. Siyah fil merkeze gelen ata saldırdı. Atı hangi taş koruyor?"
+ ],
+ [
+  "Viyana Açılışı",
+  "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+  "b1c3 g8f6 f2f4 d7d5",
+  "Beyaz önce vezirin yanındaki atı geliştirecek. Sonra merkez için mücadele başlayacak.",
+  "b1 karesindeki at c3 karesine gidiyor.",
+  "g8 karesindeki at f6 karesine gidiyor.",
+  "f2 karesindeki piyon f4 karesine gidiyor.",
+  "d7 karesindeki piyon d5 karesine gidiyor. Siyah hemen merkezden karşılık verdi. Şimdi iki tarafın da alabileceği piyonları say."
+ ],
+ [
+  "Dört At Açılışı",
+  "r1bqkb1r/pppp1ppp/2n2n2/8/3pP3/2N2N2/PPP2PPP/R1BQKB1R w KQkq - 0 5",
+  "c3d5 f6e4 d1e2 f7f5",
+  "Tahtada dört at var. Merkeze hangisi sıçrayacak? Rakip hangi piyonu alabilir?",
+  "c3 karesindeki at d5 karesine gidiyor. Şimdi f6 karesindeki taş tehdit altında.",
+  "f6 karesindeki at e4 karesindeki piyonu alıyor.",
+  "d1 karesindeki vezir e2 karesine gidiyor. Şimdi e4 karesindeki taş tehdit altında.",
+  "f7 karesindeki piyon f5 karesine gidiyor. Merkezde taşlar birbirine girdi. Önce iki tarafın da tehdit altındaki atlarını bul."
+ ],
+ [
+  "Kabul Edilmiş Şah Gambiti",
+  "rnb1kb1r/ppppnppp/8/8/2B1Pp1q/8/PPPP2PP/RNBQ1KNR w kq - 4 5",
+  "b1c3 g7g5 d2d4 f8g7",
+  "Beyaz bir piyon verdi ve şahını oynadı. Şimdi oyuna katılmayan taşları bul.",
+  "b1 karesindeki at c3 karesine gidiyor.",
+  "g7 karesindeki piyon g5 karesine gidiyor.",
+  "d2 karesindeki piyon d4 karesine gidiyor.",
+  "f8 karesindeki fil g7 karesine gidiyor. Şah kanadı açılınca beyaz şah yerinden oynamak zorunda kaldı. Artık rok hakkı yok."
+ ],
+ [
+  "Sicilya Savunması",
+  "rnbqkb1r/pp2pppp/3p1n2/8/3NP3/8/PPP2PPP/RNBQKB1R w KQkq - 1 5",
+  "b1c3 a7a6 c1g5 e7e6",
+  "Siyah merkezdeki piyona saldırıyor. Bu piyonu bir atla nasıl koruyabiliriz?",
+  "b1 karesindeki at c3 karesine gidiyor.",
+  "a7 karesindeki piyon a6 karesine gidiyor.",
+  "c1 karesindeki fil g5 karesine gidiyor. Şimdi f6 karesindeki taş tehdit altında.",
+  "e7 karesindeki piyon e6 karesine gidiyor. Siyahın son oynadığı piyon hem merkezdeki kareyi tutuyor hem de filin yolunu açıyor."
+ ],
+ [
+  "Fransız Savunması",
+  "rnbqkbnr/pppp1ppp/4p3/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+  "d2d4 d7d5 b1c3 f8b4",
+  "Siyah ilk piyonunu bir kare sürdü. Beyaz iki piyonla merkezi tutmak istiyor.",
+  "d2 karesindeki piyon d4 karesine gidiyor.",
+  "d7 karesindeki piyon d5 karesine gidiyor.",
+  "b1 karesindeki at c3 karesine gidiyor.",
+  "f8 karesindeki fil b4 karesine gidiyor. Siyah fil atı şaha bağladı. At şimdi neden oynayamıyor?"
+ ],
+ [
+  "Caro-Kann Savunması",
+  "rnbqkbnr/pp2pppp/2p5/3p4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3",
+  "e4e5 c8f5 b2b4",
+  "Siyahın açık renkli filine bak. Kendi piyonlarının arasından hangi yolla çıkabilir?",
+  "e4 karesindeki piyon e5 karesine gidiyor.",
+  "c8 karesindeki fil f5 karesine gidiyor.",
+  "b2 karesindeki piyon b4 karesine gidiyor. Beyaz kanatta alan kazanıyor. Siyah ise piyon zincirini kapatmadan önce filini dışarı çıkardı."
+ ],
+ [
+  "İskandinav Savunması",
+  "rnbqkb1r/ppp1pppp/5n2/3P4/8/8/PPPP1PPP/RNBQKBNR w KQkq - 1 3",
+  "d2d4 g7g6 c2c4 b7b5",
+  "Siyah bir piyon verdi. Beyaz şimdi yan yana iki piyonla merkeze yerleşmeyi deneyecek.",
+  "d2 karesindeki piyon d4 karesine gidiyor.",
+  "g7 karesindeki piyon g6 karesine gidiyor.",
+  "c2 karesindeki piyon c4 karesine gidiyor.",
+  "b7 karesindeki piyon b5 karesine gidiyor. Siyah bir piyon daha vererek çizgileri açmaya çalışıyor. Beyaz bu piyonu almadan önce neyi hesaplamalı?"
+ ],
+ [
+  "Pirc Savunması",
+  "rnbqkb1r/ppp1pppp/3p1n2/8/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 1 3",
+  "b1c3 g7g6 g1f3 f8g7",
+  "Beyazın iki piyonu ortada. Siyah filin köşeye yakın bir kareden merkeze nasıl baktığını izle.",
+  "b1 karesindeki at c3 karesine gidiyor.",
+  "g7 karesindeki piyon g6 karesine gidiyor.",
+  "g1 karesindeki at f3 karesine gidiyor.",
+  "f8 karesindeki fil g7 karesine gidiyor. Siyah fil uzun çapraza yerleşti. Önündeki at çekilirse merkezde hangi piyonu görebilir?"
+ ],
+ [
+  "Modern Savunma",
+  "rnbqk1nr/pp2ppbp/2pp2p1/8/3PP3/2N2N2/PPP2PPP/R1BQKB1R w KQkq - 0 5",
+  "c1g5 d8b6 d1d2 b6b2",
+  "Siyah vezirin beyaz piyonlara ulaşabileceği bir yol ara. Erken çıkan veziri korumak kolay mı?",
+  "c1 karesindeki fil g5 karesine gidiyor.",
+  "d8 karesindeki vezir b6 karesine gidiyor.",
+  "d1 karesindeki vezir d2 karesine gidiyor.",
+  "b6 karesindeki vezir b2 karesindeki piyonu alıyor. Şimdi hem c3 hem de a1 tehdit altında. Siyah vezir bir piyon kazandı. Şimdi beyaz veziri kovalayarak taşlarını geliştirebilir mi?"
+ ],
+ [
+  "Reddedilmiş Vezir Gambiti",
+  "rnbqk2r/ppp1bppp/4pn2/3p4/2PP4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 2 5",
+  "c1g5 e8g8 e2e3 b8d7",
+  "Siyah merkezi sağlam tutuyor. Bakalım beyaz fil hangi ata saldırabilecek?",
+  "c1 karesindeki fil g5 karesine gidiyor. Şimdi f6 karesindeki taş tehdit altında.",
+  "Kısa rok yapıyor.",
+  "e2 karesindeki piyon e3 karesine gidiyor.",
+  "b8 karesindeki at d7 karesine gidiyor. Siyah piyonu almak yerine merkezi destekledi. Şimdi iki tarafın da oyuna girmeyen taşlarını say."
+ ],
+ [
+  "Kabul Edilmiş Vezir Gambiti",
+  "rnbqkb1r/ppp2ppp/4pn2/8/2pP4/4PN2/PP3PPP/RNBQKB1R w KQkq - 0 5",
+  "f1c4 c7c5 e1g1 a7a6",
+  "Siyah bir piyon aldı. Beyaz bu piyonu geri alırken bir taşını da oyuna sokabilir mi?",
+  "f1 karesindeki fil c4 karesindeki piyonu alıyor.",
+  "c7 karesindeki piyon c5 karesine gidiyor.",
+  "Kısa rok yapıyor.",
+  "a7 karesindeki piyon a6 karesine gidiyor. Beyaz verdiği piyonu filiyle geri aldı ve rok yaptı. Siyah da vezir kanadında alan kazanmak istiyor."
+ ],
+ [
+  "Şah Hint Savunması",
+  "rnbqk2r/ppp1ppbp/3p1np1/8/2PPP3/2N5/PP3PPP/R1BQKBNR w KQkq - 0 5",
+  "g1f3 e8g8 f1e2 e7e5",
+  "Beyazın ortada üç piyonu var. Siyah önce şahını koruyacak, sonra merkeze saldıracak.",
+  "g1 karesindeki at f3 karesine gidiyor.",
+  "Kısa rok yapıyor.",
+  "f1 karesindeki fil e2 karesine gidiyor.",
+  "e7 karesindeki piyon e5 karesine gidiyor. Beyazın güçlü bir piyon merkezi var. Siyah son hamlesiyle bu merkeze saldırdı."
+ ],
+ [
+  "Slav Savunması",
+  "rnbqkb1r/pp2pppp/2p2n2/3p4/2PP4/5N2/PP2PPPP/RNBQKB1R w KQkq - 2 4",
+  "b1c3 d5c4 a2a4 c8f5",
+  "Siyahın vezir kanadındaki piyonlar birbirini koruyor. Filin çıkış yoluna dikkat et.",
+  "b1 karesindeki at c3 karesine gidiyor.",
+  "d5 karesindeki piyon c4 karesindeki piyonu alıyor.",
+  "a2 karesindeki piyon a4 karesine gidiyor.",
+  "c8 karesindeki fil f5 karesine gidiyor. Siyah fil piyon zincirinin dışına çıktı. Beyazın kenar piyonu siyahın ilerleyişini sınırlıyor."
+ ],
+ [
+  "İngiliz Açılışı",
+  "rnbqkb1r/pppp1ppp/5n2/4p3/2P5/2N5/PP1PPPPP/R1BQKBNR w KQkq - 2 3",
+  "g1f3 b8c6 e2e4",
+  "Beyaz ortadan başlamak yerine yandan bir piyon sürdü. Şimdi merkezi nasıl kontrol edecek?",
+  "g1 karesindeki at f3 karesine gidiyor.",
+  "b8 karesindeki at c6 karesine gidiyor.",
+  "e2 karesindeki piyon e4 karesine gidiyor. Beyaz iki piyonla ortadaki aynı kareyi kontrol ediyor. Bakalım o kareyi bulabilecek misin?"
+ ],
+ [
+  "Réti Açılışı",
+  "rn1qkb1r/pp2pppp/2p2n2/3p1b2/8/5NP1/PPPPPPBP/RNBQ1RK1 w kq - 2 5",
+  "d2d3 h7h6 c2c4 e7e6",
+  "Beyazın fili uzun çapraza çoktan yerleşti. Şimdi piyonlar ona nasıl yardım edebilir?",
+  "d2 karesindeki piyon d3 karesine gidiyor.",
+  "h7 karesindeki piyon h6 karesine gidiyor.",
+  "c2 karesindeki piyon c4 karesine gidiyor.",
+  "e7 karesindeki piyon e6 karesine gidiyor. Beyaz önce atını ve filini geliştirdi. Şimdi yandan siyahın merkezine saldırabilir."
+ ],
+ [
+  "Nimzo-Hint Savunması",
+  "rnbqkb1r/pppp1ppp/4pn2/8/2PP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 3",
+  "b1c3 f8b4 d1c2",
+  "Beyaz at merkeze çıkacak. Siyah bir fille bu atı nasıl kıpırdayamaz hâle getirebilir?",
+  "b1 karesindeki at c3 karesine gidiyor.",
+  "f8 karesindeki fil b4 karesine gidiyor. Şimdi c3 karesindeki taş tehdit altında.",
+  "d1 karesindeki vezir c2 karesine gidiyor. Beyaz vezir atı koruyor. Fil atı alırsa vezirle geri almak piyonların üst üste gelmesini önler."
+ ],
+ [
+  "Grünfeld Savunması",
+  "rnbqkb1r/pppppp1p/5np1/8/2PP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 3",
+  "b1c3 d7d5 c4d5 f6d5",
+  "Beyaz merkezde alan kazanıyor. Siyah bir piyon sürerek hemen karşılık verecek.",
+  "b1 karesindeki at c3 karesine gidiyor.",
+  "d7 karesindeki piyon d5 karesine gidiyor.",
+  "c4 karesindeki piyon d5 karesindeki piyonu alıyor.",
+  "f6 karesindeki at d5 karesindeki piyonu alıyor. Siyah, beyazın merkez kurmasına izin verdi. Şimdi merkezi uzaktan hedef alacak."
+ ],
+ [
+  "Katalan Açılışı",
+  "rnbqkb1r/ppp2ppp/4pn2/8/2pP4/6P1/PP2PPBP/RNBQK1NR w KQkq - 0 5",
+  "d1a4 b8d7 a4c4",
+  "Siyah bir piyon aldı. Beyaz vezirin şah çekerek nasıl zaman kazandığına bak.",
+  "d1 karesindeki vezir a4 karesine gidiyor ve şah çekiyor.",
+  "b8 karesindeki at d7 karesine gidiyor.",
+  "a4 karesindeki vezir c4 karesindeki piyonu alıyor. Beyaz vezir şah çekerek zaman kazandı ve verdiği piyonu geri aldı."
+ ],
+ [
+  "Hollanda Savunması",
+  "rnbqkb1r/ppppp2p/5np1/5p2/2PP4/6P1/PP2PP1P/RNBQKBNR w KQkq - 0 4",
+  "f1g2 f8g7 g1f3",
+  "Siyah ilk hamlesinde şahının yanındaki piyonu iki kare sürdü. Şimdi iki tarafın da fillerine bak.",
+  "f1 karesindeki fil g2 karesine gidiyor.",
+  "f8 karesindeki fil g7 karesine gidiyor.",
+  "g1 karesindeki at f3 karesine gidiyor. İki fil karşılıklı uzun çaprazda. Aralarındaki taşlar çekilirse ne olacağını düşün."
+ ],
+ [
+  "Petrov Savunması",
+  "rnbqkb1r/ppp2ppp/3p1n2/4N3/4P3/8/PPPP1PPP/RNBQKB1R w KQkq - 0 4",
+  "e5f3 f6e4 d2d4",
+  "İki at da rakibin merkez piyonuna saldırdı. Beyaz bir piyon aldı bile. Şimdi sıra kimde?",
+  "e5 karesindeki at f3 karesine gidiyor.",
+  "f6 karesindeki at e4 karesindeki piyonu alıyor.",
+  "d2 karesindeki piyon d4 karesine gidiyor. İki taraf da birer merkez piyonu aldı. Beyaz şimdi merkezde yeniden yer kazanıyor."
+ ],
+ [
+  "Yarı Slav Savunması",
+  "r1bqkb1r/pp1n1ppp/2p1pn2/3p4/2PP4/2N1PN2/PP3PPP/R1BQKB1R w KQkq - 2 6",
+  "f1d3 d5c4 d3c4 b7b5",
+  "Siyahın üç piyonu bir üçgen oluşturdu. Beyaz filin nereye çıkacağını tahmin et.",
+  "f1 karesindeki fil d3 karesine gidiyor.",
+  "d5 karesindeki piyon c4 karesindeki piyonu alıyor. Şimdi d3 karesindeki taş tehdit altında.",
+  "d3 karesindeki fil c4 karesindeki piyonu alıyor.",
+  "b7 karesindeki piyon b5 karesine gidiyor. Siyah, beyaz fili geri çekilmeye zorluyor. Filin gidebileceği güvenli kareleri bul."
+ ],
+ [
+  "Benoni Savunması",
+  "rnbqkb1r/pp1p1ppp/5n2/2pp4/2P5/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 5",
+  "c4d5 d7d6 b1c3 g7g6",
+  "Beyazın ilerideki piyonu siyahın alanını daraltıyor. Siyah filini nereden oyuna sokabilir?",
+  "c4 karesindeki piyon d5 karesindeki piyonu alıyor.",
+  "d7 karesindeki piyon d6 karesine gidiyor.",
+  "b1 karesindeki at c3 karesine gidiyor.",
+  "g7 karesindeki piyon g6 karesine gidiyor. Beyazın ilerideki piyonu alan kazandırıyor. Siyah bu piyona yandan nasıl saldırabilir?"
+ ],
+ [
+  "İki hamlede mat · 1",
+  "8/8/3r1pk1/2Q5/8/4P3/3q1PPP/1R4K1 b - - 11 42",
+  "d2d1 b1d1 d6d1",
+  "Şahı önce dar bir alana sür. Sonra hangi taşın son şahı çekeceğini bul.",
+  "d2 karesindeki vezir d1 karesine gidiyor ve şah çekiyor. Tek bir cevap var.",
+  "b1 karesindeki kale d1 karesindeki veziri alıyor. Şimdi d6 karesindeki taş tehdit altında.",
+  "d6 karesindeki kale d1 karesindeki kaleyi alıyor. Şah mat!"
+ ],
+ [
+  "İki hamlede mat · 2",
+  "3r2k1/R5p1/7p/8/5n2/B2b2P1/PP3P1P/3R3K b - - 0 31",
+  "d3e4 h1g1 d8d1",
+  "Şahı önce dar bir alana sür. Sonra hangi taşın son şahı çekeceğini bul.",
+  "d3 karesindeki fil e4 karesine gidiyor ve şah çekiyor.",
+  "h1 karesindeki şah g1 karesine gidiyor.",
+  "d8 karesindeki kale d1 karesindeki kaleyi alıyor. Şah mat!"
+ ],
+ [
+  "İki hamlede mat · 3",
+  "rk3r2/pp2n1pp/1q6/3Q4/3p4/6P1/PP3PBP/2R3K1 w - - 0 26",
+  "d5e5 b6d6 e5d6",
+  "Şahı önce dar bir alana sür. Sonra hangi taşın son şahı çekeceğini bul.",
+  "d5 karesindeki vezir e5 karesine gidiyor ve şah çekiyor. Bir de e7 karesine bak. Aynı taş oraya da saldırıyor.",
+  "b6 karesindeki vezir d6 karesine gidiyor. Şimdi e5 karesindeki taş tehdit altında.",
+  "e5 karesindeki vezir d6 karesindeki veziri alıyor. Şah mat!"
+ ],
+ [
+  "İki hamlede mat · 4",
+  "4r1k1/pR3pp1/q6p/4P3/4QP2/8/6PP/rR5K b - - 0 28",
+  "a6f1 b1f1 a1f1",
+  "Şahı önce dar bir alana sür. Sonra hangi taşın son şahı çekeceğini bul.",
+  "a6 karesindeki vezir f1 karesine gidiyor ve şah çekiyor. Tek bir cevap var.",
+  "b1 karesindeki kale f1 karesindeki veziri alıyor. Şimdi a1 karesindeki taş tehdit altında.",
+  "a1 karesindeki kale f1 karesindeki kaleyi alıyor. Şah mat!"
+ ],
+ [
+  "İki hamlede mat · 5",
+  "8/6pk/4p2p/3q4/3P1K2/2Q1PP1P/8/8 b - - 0 49",
+  "d5g5 f4e4 g5f5",
+  "Şahı önce dar bir alana sür. Sonra hangi taşın son şahı çekeceğini bul.",
+  "d5 karesindeki vezir g5 karesine gidiyor ve şah çekiyor. Tek bir cevap var.",
+  "f4 karesindeki şah e4 karesine gidiyor.",
+  "g5 karesindeki vezir f5 karesine gidiyor. Şah mat!"
+ ],
+ [
+  "Arka sıra · 1",
+  "6k1/p4ppp/2R5/1p4P1/3q4/7P/1N2r3/1K6 w - - 1 48",
+  "c6c8 d4d8 c8d8 e2e8 d8e8",
+  "Şahın önündeki piyonlara bak. Şah kendi taşlarının arasında sıkışmış olabilir mi?",
+  "c6 karesindeki kale c8 karesine gidiyor ve şah çekiyor.",
+  "d4 karesindeki vezir d8 karesine gidiyor. Şimdi c8 karesindeki taş tehdit altında.",
+  "c8 karesindeki kale d8 karesindeki veziri alıyor ve şah çekiyor. Tek bir cevap var.",
+  "e2 karesindeki kale e8 karesine gidiyor. Şimdi d8 karesindeki taş tehdit altında.",
+  "d8 karesindeki kale e8 karesindeki kaleyi alıyor. Şah mat!"
+ ],
+ [
+  "Arka sıra · 2",
+  "6k1/ppp1rppp/8/8/6b1/8/PPP2PPP/3R2K1 w - - 0 23",
+  "d1d8 e7e8 d8e8",
+  "Şahın önündeki piyonlara bak. Şah kendi taşlarının arasında sıkışmış olabilir mi?",
+  "d1 karesindeki kale d8 karesine gidiyor ve şah çekiyor. Tek bir cevap var.",
+  "e7 karesindeki kale e8 karesine gidiyor. Şimdi d8 karesindeki taş tehdit altında.",
+  "d8 karesindeki kale e8 karesindeki kaleyi alıyor. Şah mat!"
+ ],
+ [
+  "Arka sıra · 3",
+  "1k3r2/q5r1/2Qp3p/3Bp3/2N1P1p1/P7/1PP2PPP/R5K1 b - - 13 35",
+  "a7f2 g1h1 f2f1 a1f1 f8f1",
+  "Şahın önündeki piyonlara bak. Şah kendi taşlarının arasında sıkışmış olabilir mi?",
+  "a7 karesindeki vezir f2 karesindeki piyonu alıyor ve şah çekiyor. Tek bir cevap var.",
+  "g1 karesindeki şah h1 karesine gidiyor.",
+  "f2 karesindeki vezir f1 karesine gidiyor ve şah çekiyor. Tek bir cevap var.",
+  "a1 karesindeki kale f1 karesindeki veziri alıyor. Şimdi f8 karesindeki taş tehdit altında.",
+  "f8 karesindeki kale f1 karesindeki kaleyi alıyor. Şah mat!"
+ ],
+ [
+  "Arka sıra · 4",
+  "7k/1p1q2pp/p4p2/3P4/4nQ2/7P/1P3PP1/6K1 w - - 0 35",
+  "f4b8 d7c8 b8c8",
+  "Şahın önündeki piyonlara bak. Şah kendi taşlarının arasında sıkışmış olabilir mi?",
+  "f4 karesindeki vezir b8 karesine gidiyor ve şah çekiyor.",
+  "d7 karesindeki vezir c8 karesine gidiyor. Şimdi b8 karesindeki taş tehdit altında.",
+  "b8 karesindeki vezir c8 karesindeki veziri alıyor. Şah mat!"
+ ],
+ [
+  "Arka sıra · 5",
+  "8/pp5k/4RQp1/3p1p1p/8/8/q5PP/7K b - - 0 33",
+  "a2b1 e6e1 b1e1",
+  "Şahın önündeki piyonlara bak. Şah kendi taşlarının arasında sıkışmış olabilir mi?",
+  "a2 karesindeki vezir b1 karesine gidiyor ve şah çekiyor. Tek bir cevap var.",
+  "e6 karesindeki kale e1 karesine gidiyor. Şimdi b1 karesindeki taş tehdit altında.",
+  "b1 karesindeki vezir e1 karesindeki kaleyi alıyor. Şah mat!"
+ ],
+ [
+  "Çatal · 1",
+  "7k/1ppq1p2/3p1n1p/p2Pp2b/P1P1P2P/4Q3/1BB3PK/R7 b - - 0 33",
+  "f6g4 h2g1 g4e3",
+  "İki değerli hedef bul. Bir taşınla iki hedefe aynı anda saldırmayı dene.",
+  "f6 karesindeki at g4 karesine gidiyor ve şah çekiyor. Bir de e3 karesine bak. Aynı taş oraya da saldırıyor.",
+  "h2 karesindeki şah g1 karesine gidiyor.",
+  "g4 karesindeki at e3 karesindeki veziri alıyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Çatal · 2",
+  "8/4npk1/4b3/R3K1PP/8/8/8/8 b - - 0 50",
+  "e7c6 e5e4 c6a5",
+  "İki değerli hedef bul. Bir taşınla iki hedefe aynı anda saldırmayı dene.",
+  "e7 karesindeki at c6 karesine gidiyor ve şah çekiyor. Bir de a5 karesine bak. Aynı taş oraya da saldırıyor.",
+  "e5 karesindeki şah e4 karesine gidiyor.",
+  "c6 karesindeki at a5 karesindeki kaleyi alıyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Çatal · 3",
+  "3r3k/p3q1pp/1rp1Pn2/3p1P2/7Q/1PN5/P5PP/4RRK1 b - - 1 27",
+  "e7c5 h4f2 c5c3",
+  "İki değerli hedef bul. Bir taşınla iki hedefe aynı anda saldırmayı dene.",
+  "e7 karesindeki vezir c5 karesine gidiyor ve şah çekiyor. Bir de c3 karesine bak. Aynı taş oraya da saldırıyor.",
+  "h4 karesindeki vezir f2 karesine gidiyor. Şimdi c5 karesindeki taş tehdit altında.",
+  "c5 karesindeki vezir c3 karesindeki atı alıyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Çatal · 4",
+  "2r1k2r/1p3ppp/p2Rpn2/q1p5/2Q1p3/4B3/PPP2PPP/2K4R w k - 1 15",
+  "d6e6 f7e6 c4e6 e8f8 e6c8",
+  "İki değerli hedef bul. Bir taşınla iki hedefe aynı anda saldırmayı dene.",
+  "d6 karesindeki kale e6 karesindeki piyonu alıyor ve şah çekiyor. Bir de f6 karesine bak. Aynı taş oraya da saldırıyor.",
+  "f7 karesindeki piyon e6 karesindeki kaleyi alıyor.",
+  "c4 karesindeki vezir e6 karesindeki piyonu alıyor ve şah çekiyor. Bir de c8 karesine bak. Aynı taş oraya da saldırıyor.",
+  "e8 karesindeki şah f8 karesine gidiyor.",
+  "e6 karesindeki vezir c8 karesindeki kaleyi alıyor ve şah çekiyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Çatal · 5",
+  "r2qk1r1/1pp2ppp/p1pb4/4P2b/3Q1nP1/1P3N1P/PBPN1P2/R4RK1 b q - 0 13",
+  "f4e2 g1g2 e2d4",
+  "İki değerli hedef bul. Bir taşınla iki hedefe aynı anda saldırmayı dene.",
+  "f4 karesindeki at e2 karesine gidiyor ve şah çekiyor. Bir de d4 karesine bak. Aynı taş oraya da saldırıyor.",
+  "g1 karesindeki şah g2 karesine gidiyor.",
+  "e2 karesindeki at d4 karesindeki veziri alıyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Açmaz · 1",
+  "5bk1/2r2p2/p5p1/1p6/3Q4/3P4/PP1r2PP/5RK1 b - - 2 29",
+  "f8c5 d4c5 c7c5",
+  "Aynı çizgide duran taşlara bak. Öndeki taş çekilirse arkadaki taş güvende kalır mı?",
+  "f8 karesindeki fil c5 karesine gidiyor. Şimdi d4 karesindeki taş tehdit altında.",
+  "d4 karesindeki vezir c5 karesindeki fili alıyor. Şimdi c7 karesindeki taş tehdit altında.",
+  "c7 karesindeki kale c5 karesindeki veziri alıyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Açmaz · 2",
+  "4Qb1k/1p1N2p1/p1p4p/4P3/8/6KP/P5P1/4q3 w - - 16 39",
+  "g3h2 e1f2 e8f8 f2f8 d7f8",
+  "Aynı çizgide duran taşlara bak. Öndeki taş çekilirse arkadaki taş güvende kalır mı?",
+  "g3 karesindeki şah h2 karesine gidiyor.",
+  "e1 karesindeki vezir f2 karesine gidiyor.",
+  "e8 karesindeki vezir f8 karesindeki fili alıyor ve şah çekiyor. Bir de f2 karesine bak. Aynı taş oraya da saldırıyor.",
+  "f2 karesindeki vezir f8 karesindeki veziri alıyor.",
+  "d7 karesindeki at f8 karesindeki veziri alıyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Açmaz · 3",
+  "5qk1/pQ3ppp/5n2/3p4/8/1P2PP2/r4P1P/5RK1 w - - 0 24",
+  "f1c1 g7g6 c1c8 f8c8 b7c8",
+  "Aynı çizgide duran taşlara bak. Öndeki taş çekilirse arkadaki taş güvende kalır mı?",
+  "f1 karesindeki kale c1 karesine gidiyor.",
+  "g7 karesindeki piyon g6 karesine gidiyor.",
+  "c1 karesindeki kale c8 karesine gidiyor. Şimdi f8 karesindeki taş tehdit altında.",
+  "f8 karesindeki vezir c8 karesindeki kaleyi alıyor. Şimdi b7 karesindeki taş tehdit altında.",
+  "b7 karesindeki vezir c8 karesindeki veziri alıyor ve şah çekiyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Açmaz · 4",
+  "2k4r/ppp2ppp/8/3b1q2/1Q6/8/PPr1BPPP/R3K2R w KQ - 0 20",
+  "e2g4 h8e8 e1d1 d5e6 g4f5",
+  "Aynı çizgide duran taşlara bak. Öndeki taş çekilirse arkadaki taş güvende kalır mı?",
+  "e2 karesindeki fil g4 karesine gidiyor. Şimdi f5 karesindeki taş tehdit altında.",
+  "h8 karesindeki kale e8 karesine gidiyor ve şah çekiyor.",
+  "e1 karesindeki şah d1 karesine gidiyor. Şimdi c2 karesindeki taş tehdit altında.",
+  "d5 karesindeki fil e6 karesine gidiyor.",
+  "g4 karesindeki fil f5 karesindeki veziri alıyor. Şimdi hem e6 hem de c2 tehdit altında. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Açmaz · 5",
+  "r7/2k1bRpp/1p6/1Bn5/4q3/7Q/r5PP/2R4K w - - 5 36",
+  "h3d7 c7b8 d7e8 b8a7 f7e7",
+  "Aynı çizgide duran taşlara bak. Öndeki taş çekilirse arkadaki taş güvende kalır mı?",
+  "h3 karesindeki vezir d7 karesine gidiyor ve şah çekiyor. Tek bir cevap var.",
+  "c7 karesindeki şah b8 karesine gidiyor.",
+  "d7 karesindeki vezir e8 karesine gidiyor ve şah çekiyor. Bir de e7 karesine bak. Aynı taş oraya da saldırıyor.",
+  "b8 karesindeki şah a7 karesine gidiyor.",
+  "f7 karesindeki kale e7 karesindeki fili alıyor ve şah çekiyor. Bir de e4 karesine bak. Aynı taş oraya da saldırıyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Açılan saldırı · 1",
+  "8/8/8/r3kPR1/1p6/3K4/8/8 w - - 0 56",
+  "f5f6 e5f6 g5a5",
+  "Öndeki taş çekilince arkasındaki taşın yolu açılır. Hangi çizgi açılacak?",
+  "f5 karesindeki piyon f6 karesine gidiyor ve şah çekiyor.",
+  "e5 karesindeki şah f6 karesindeki piyonu alıyor. Şimdi g5 karesindeki taş tehdit altında.",
+  "g5 karesindeki kale a5 karesindeki kaleyi alıyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Açılan saldırı · 2",
+  "8/p3r2p/Pkp3pn/1pp2p2/8/1PBK1P2/2PP1P2/R7 w - - 0 32",
+  "c3a5 b6a6 a5d8 a6b7 d8e7",
+  "Öndeki taş çekilince arkasındaki taşın yolu açılır. Hangi çizgi açılacak?",
+  "c3 karesindeki fil a5 karesine gidiyor ve şah çekiyor. Tek bir cevap var.",
+  "b6 karesindeki şah a6 karesindeki piyonu alıyor. Şimdi a5 karesindeki taş tehdit altında.",
+  "a5 karesindeki fil d8 karesine gidiyor ve şah çekiyor. Tek bir cevap var.",
+  "a6 karesindeki şah b7 karesine gidiyor.",
+  "d8 karesindeki fil e7 karesindeki kaleyi alıyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Açılan saldırı · 3",
+  "3r4/1k3ppp/3b1n2/2R5/8/8/PP3PPP/3R2K1 b - - 0 21",
+  "d6h2 g1h2 d8d1",
+  "Öndeki taş çekilince arkasındaki taşın yolu açılır. Hangi çizgi açılacak?",
+  "d6 karesindeki fil h2 karesindeki piyonu alıyor ve şah çekiyor.",
+  "g1 karesindeki şah h2 karesindeki fili alıyor.",
+  "d8 karesindeki kale d1 karesindeki kaleyi alıyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Açılan saldırı · 4",
+  "5qk1/2Nr3p/1p3ppb/pP2p3/2PnP3/1P4BP/Q4PP1/3R2K1 b - - 0 31",
+  "d4f3 g2f3 d7d1",
+  "Öndeki taş çekilince arkasındaki taşın yolu açılır. Hangi çizgi açılacak?",
+  "d4 karesindeki at f3 karesine gidiyor ve şah çekiyor.",
+  "g2 karesindeki piyon f3 karesindeki atı alıyor.",
+  "d7 karesindeki kale d1 karesindeki kaleyi alıyor ve şah çekiyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Açılan saldırı · 5",
+  "5rk1/6p1/2pR3p/1p2pNn1/2q1P3/2P1Q1P1/r6P/5RK1 w - - 11 31",
+  "f5e7 g8h7 f1f8 a2a1 g1g2",
+  "Öndeki taş çekilince arkasındaki taşın yolu açılır. Hangi çizgi açılacak?",
+  "f5 karesindeki at e7 karesine gidiyor ve şah çekiyor.",
+  "g8 karesindeki şah h7 karesine gidiyor.",
+  "f1 karesindeki kale f8 karesindeki kaleyi alıyor.",
+  "a2 karesindeki kale a1 karesine gidiyor ve şah çekiyor.",
+  "g1 karesindeki şah g2 karesine gidiyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Saptırma · 1",
+  "5rk1/1Q3ppp/1p4r1/2pN4/7q/P2P3P/1PP4K/R4R2 b - - 2 27",
+  "h4g3 h2h1 g3h3",
+  "Rakibin önemli bir kareyi koruyan taşını bul. Onu başka bir yere çekebilir misin?",
+  "h4 karesindeki vezir g3 karesine gidiyor ve şah çekiyor. Tek bir cevap var.",
+  "h2 karesindeki şah h1 karesine gidiyor.",
+  "g3 karesindeki vezir h3 karesindeki piyonu alıyor. Şah mat!"
+ ],
+ [
+  "Saptırma · 2",
+  "8/p4q1k/1p1bQ3/1P3rpp/3P4/6P1/1B5P/4R1K1 b - - 3 30",
+  "f5f1 e1f1 f7e6",
+  "Rakibin önemli bir kareyi koruyan taşını bul. Onu başka bir yere çekebilir misin?",
+  "f5 karesindeki kale f1 karesine gidiyor ve şah çekiyor. Bir de e1 karesine bak. Aynı taş oraya da saldırıyor.",
+  "e1 karesindeki kale f1 karesindeki kaleyi alıyor. Şimdi f7 karesindeki taş tehdit altında.",
+  "f7 karesindeki vezir e6 karesindeki veziri alıyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Saptırma · 3",
+  "3rrbk1/3n1pp1/p1Bp3p/8/3Q3q/2N4P/PP3PP1/R2R2K1 b - - 2 20",
+  "e8e1 d1e1 h4d4",
+  "Rakibin önemli bir kareyi koruyan taşını bul. Onu başka bir yere çekebilir misin?",
+  "e8 karesindeki kale e1 karesine gidiyor ve şah çekiyor. Bir de d1 karesine bak. Aynı taş oraya da saldırıyor.",
+  "d1 karesindeki kale e1 karesindeki kaleyi alıyor.",
+  "h4 karesindeki vezir d4 karesindeki veziri alıyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Saptırma · 4",
+  "r2q1r2/ppp2p2/3p1nk1/4p1p1/2B1P3/2NP2Q1/PPP5/2K4R w - - 1 20",
+  "g3h3 f8h8 h3f5 g6g7 f5g5",
+  "Rakibin önemli bir kareyi koruyan taşını bul. Onu başka bir yere çekebilir misin?",
+  "g3 karesindeki vezir h3 karesine gidiyor.",
+  "f8 karesindeki kale h8 karesine gidiyor. Şimdi h3 karesindeki taş tehdit altında.",
+  "h3 karesindeki vezir f5 karesine gidiyor ve şah çekiyor. Tek bir cevap var.",
+  "g6 karesindeki şah g7 karesine gidiyor.",
+  "f5 karesindeki vezir g5 karesindeki piyonu alıyor ve şah çekiyor. Tek bir cevap var. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Saptırma · 5",
+  "2r2b1r/1p2k3/p4p1p/q1nPp3/3p2P1/1B3Q2/PPP2P1P/1K1R3R w - - 4 19",
+  "d5d6 e7d6 f3f6 d6c7 f6h8",
+  "Rakibin önemli bir kareyi koruyan taşını bul. Onu başka bir yere çekebilir misin?",
+  "d5 karesindeki piyon d6 karesine gidiyor ve şah çekiyor.",
+  "e7 karesindeki şah d6 karesindeki piyonu alıyor.",
+  "f3 karesindeki vezir f6 karesindeki piyonu alıyor ve şah çekiyor. Bir de f8 karesine bak. Aynı taş oraya da saldırıyor.",
+  "d6 karesindeki şah c7 karesine gidiyor.",
+  "f6 karesindeki vezir h8 karesindeki kaleyi alıyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Savunucuyu al · 1",
+  "r4r1k/ppp1n1p1/2n3q1/1B1pPpBb/3P4/P1P2N1P/5PP1/1R1Q1RK1 b - - 5 17",
+  "h5f3 d1f3 g6g5",
+  "Almak istediğin taşı kim koruyor? Önce o savunucuyu ortadan kaldırmayı düşün.",
+  "h5 karesindeki fil f3 karesindeki atı alıyor. Şimdi d1 karesindeki taş tehdit altında.",
+  "d1 karesindeki vezir f3 karesindeki fili alıyor.",
+  "g6 karesindeki vezir g5 karesindeki fili alıyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Savunucuyu al · 2",
+  "r4bk1/5p2/3p2p1/R1p1p2p/2P4P/1rB2PP1/1PR1P3/6K1 b - - 0 33",
+  "b3c3 c2c3 a8a5",
+  "Almak istediğin taşı kim koruyor? Önce o savunucuyu ortadan kaldırmayı düşün.",
+  "b3 karesindeki kale c3 karesindeki fili alıyor. Şimdi c2 karesindeki taş tehdit altında.",
+  "c2 karesindeki kale c3 karesindeki kaleyi alıyor.",
+  "a8 karesindeki kale a5 karesindeki kaleyi alıyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Savunucuyu al · 3",
+  "5r1k/pp4bp/3qp2p/3p4/b2n4/3BQP2/PP3P1P/2R3RK w - - 4 22",
+  "g1g7 h8g7 e3d4",
+  "Almak istediğin taşı kim koruyor? Önce o savunucuyu ortadan kaldırmayı düşün.",
+  "g1 karesindeki kale g7 karesindeki fili alıyor.",
+  "h8 karesindeki şah g7 karesindeki kaleyi alıyor.",
+  "e3 karesindeki vezir d4 karesindeki atı alıyor ve şah çekiyor. Bir de a4 karesine bak. Aynı taş oraya da saldırıyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Savunucuyu al · 4",
+  "r4k2/1qr1p2p/3p1p2/3P1Pp1/b2Q4/2P1RB2/6PP/4R1K1 w - - 0 30",
+  "e3e7 c7e7 d4f6",
+  "Almak istediğin taşı kim koruyor? Önce o savunucuyu ortadan kaldırmayı düşün.",
+  "e3 karesindeki kale e7 karesindeki piyonu alıyor. Şimdi c7 karesindeki taş tehdit altında.",
+  "c7 karesindeki kale e7 karesindeki kaleyi alıyor. Şimdi e1 karesindeki taş tehdit altında.",
+  "d4 karesindeki vezir f6 karesindeki piyonu alıyor ve şah çekiyor. Bir de e7 karesine bak. Aynı taş oraya da saldırıyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Savunucuyu al · 5",
+  "3rr1k1/5pb1/p2q2pp/1ppN4/1Pn4Q/4PBP1/P4PK1/3R3R w - - 1 31",
+  "d5e7 d6e7 h4e7 e8e7 d1d8",
+  "Almak istediğin taşı kim koruyor? Önce o savunucuyu ortadan kaldırmayı düşün.",
+  "d5 karesindeki at e7 karesine gidiyor ve şah çekiyor.",
+  "d6 karesindeki vezir e7 karesindeki atı alıyor. Şimdi h4 karesindeki taş tehdit altında.",
+  "h4 karesindeki vezir e7 karesindeki veziri alıyor. Şimdi hem d8 hem de e8 tehdit altında.",
+  "e8 karesindeki kale e7 karesindeki veziri alıyor.",
+  "d1 karesindeki kale d8 karesindeki kaleyi alıyor ve şah çekiyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "İleri piyon · 1",
+  "8/8/8/1n6/1P5p/3NK1k1/8/8 b - - 0 61",
+  "h4h3 d3f2 h3h2 f2h1 g3g2",
+  "Son sıraya yaklaşan piyona bak. Önünde kaç kare kaldı?",
+  "h4 karesindeki piyon h3 karesine gidiyor.",
+  "d3 karesindeki at f2 karesine gidiyor.",
+  "h3 karesindeki piyon h2 karesine gidiyor.",
+  "f2 karesindeki at h1 karesine gidiyor ve şah çekiyor.",
+  "g3 karesindeki şah g2 karesine gidiyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "İleri piyon · 2",
+  "r5k1/1R1n1p1p/4p3/4P3/2qPNp2/2p4P/2Q2PP1/6K1 b - - 3 25",
+  "a8a1 b7b1 a1b1 c2b1 c3c2",
+  "Son sıraya yaklaşan piyona bak. Önünde kaç kare kaldı?",
+  "a8 karesindeki kale a1 karesine gidiyor ve şah çekiyor.",
+  "b7 karesindeki kale b1 karesine gidiyor. Şimdi a1 karesindeki taş tehdit altında.",
+  "a1 karesindeki kale b1 karesindeki kaleyi alıyor ve şah çekiyor.",
+  "c2 karesindeki vezir b1 karesindeki kaleyi alıyor.",
+  "c3 karesindeki piyon c2 karesine gidiyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "İleri piyon · 3",
+  "6k1/4Rp1p/3P2p1/8/4P3/6KP/8/3r4 w - - 1 42",
+  "d6d7 g8g7 e4e5 g6g5 e5e6",
+  "Son sıraya yaklaşan piyona bak. Önünde kaç kare kaldı?",
+  "d6 karesindeki piyon d7 karesine gidiyor.",
+  "g8 karesindeki şah g7 karesine gidiyor.",
+  "e4 karesindeki piyon e5 karesine gidiyor.",
+  "g6 karesindeki piyon g5 karesine gidiyor.",
+  "e5 karesindeki piyon e6 karesine gidiyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "İleri piyon · 4",
+  "8/3K2k1/4P3/5P1b/8/8/8/8 w - - 5 62",
+  "d7e7 g7h6 f5f6 h6g5 f6f7",
+  "Son sıraya yaklaşan piyona bak. Önünde kaç kare kaldı?",
+  "d7 karesindeki şah e7 karesine gidiyor.",
+  "g7 karesindeki şah h6 karesine gidiyor.",
+  "f5 karesindeki piyon f6 karesine gidiyor.",
+  "h6 karesindeki şah g5 karesine gidiyor.",
+  "f6 karesindeki piyon f7 karesine gidiyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "İleri piyon · 5",
+  "r2q1rk1/pp3ppp/2P1p3/5b2/2P2B2/6P1/P4PBP/b2Q1RK1 w - - 0 16",
+  "c6b7 d8d1 f1d1",
+  "Son sıraya yaklaşan piyona bak. Önünde kaç kare kaldı?",
+  "c6 karesindeki piyon b7 karesindeki piyonu alıyor. Şimdi a8 karesindeki taş tehdit altında.",
+  "d8 karesindeki vezir d1 karesindeki veziri alıyor. Şimdi f1 karesindeki taş tehdit altında.",
+  "f1 karesindeki kale d1 karesindeki veziri alıyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Savunma · 1",
+  "8/7p/8/8/5p1k/5P2/6P1/7K b - - 4 51",
+  "h4g3 h1g1 h7h5",
+  "Bir an için rakibin yerine geç. Planını bulduktan sonra onu nasıl durduracağını düşün.",
+  "h4 karesindeki şah g3 karesine gidiyor.",
+  "h1 karesindeki şah g1 karesine gidiyor.",
+  "h7 karesindeki piyon h5 karesine gidiyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Savunma · 2",
+  "4r2k/5r1n/2b2P1Q/q3P2P/2B5/1pP5/1P6/2KNR3 w - - 3 36",
+  "c4f7 a5a1 c1d2 e8d8 d2e2",
+  "Bir an için rakibin yerine geç. Planını bulduktan sonra onu nasıl durduracağını düşün.",
+  "c4 karesindeki fil f7 karesindeki kaleyi alıyor. Şimdi e8 karesindeki taş tehdit altında.",
+  "a5 karesindeki vezir a1 karesine gidiyor ve şah çekiyor. Tek bir cevap var.",
+  "c1 karesindeki şah d2 karesine gidiyor.",
+  "e8 karesindeki kale d8 karesine gidiyor ve şah çekiyor.",
+  "d2 karesindeki şah e2 karesine gidiyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Savunma · 3",
+  "8/8/8/8/4Rp2/5k1K/8/8 b - - 0 45",
+  "f3e4 h3g2 e4e3 g2f1 e3f3",
+  "Bir an için rakibin yerine geç. Planını bulduktan sonra onu nasıl durduracağını düşün.",
+  "f3 karesindeki şah e4 karesindeki kaleyi alıyor.",
+  "h3 karesindeki şah g2 karesine gidiyor.",
+  "e4 karesindeki şah e3 karesine gidiyor.",
+  "g2 karesindeki şah f1 karesine gidiyor.",
+  "e3 karesindeki şah f3 karesine gidiyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Savunma · 4",
+  "8/2p3k1/1p1p2Pn/p2P1K1P/P1P5/1P6/8/8 w - - 3 54",
+  "f5e6 h6g8 e6d7",
+  "Bir an için rakibin yerine geç. Planını bulduktan sonra onu nasıl durduracağını düşün.",
+  "f5 karesindeki şah e6 karesine gidiyor.",
+  "h6 karesindeki at g8 karesine gidiyor.",
+  "e6 karesindeki şah d7 karesine gidiyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Savunma · 5",
+  "8/p5p1/1p4p1/2p2kPp/5P1P/2P2K2/PP6/8 w - - 0 43",
+  "c3c4 a7a6 a2a4 f5e6 f3e4",
+  "Bir an için rakibin yerine geç. Planını bulduktan sonra onu nasıl durduracağını düşün.",
+  "c3 karesindeki piyon c4 karesine gidiyor.",
+  "a7 karesindeki piyon a6 karesine gidiyor.",
+  "a2 karesindeki piyon a4 karesine gidiyor.",
+  "f5 karesindeki şah e6 karesine gidiyor.",
+  "f3 karesindeki şah e4 karesine gidiyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Sessiz hamle · 1",
+  "8/1k1q4/8/p4Q1p/3Np2P/3bP3/5PP1/6K1 b - - 1 51",
+  "d7f5 d4f5 a5a4 f5d4 a4a3",
+  "Her güçlü hamle şah çekmez. Tehdit yaratan sakin bir hamle de ara.",
+  "d7 karesindeki vezir f5 karesindeki veziri alıyor.",
+  "d4 karesindeki at f5 karesindeki veziri alıyor.",
+  "a5 karesindeki piyon a4 karesine gidiyor.",
+  "f5 karesindeki at d4 karesine gidiyor.",
+  "a4 karesindeki piyon a3 karesine gidiyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Sessiz hamle · 2",
+  "4rr1k/pp3pR1/4q2p/3p4/3P1B2/6Q1/PP4PP/6K1 w - - 1 26",
+  "f4e5 e6e5 d4e5",
+  "Her güçlü hamle şah çekmez. Tehdit yaratan sakin bir hamle de ara.",
+  "f4 karesindeki fil e5 karesine gidiyor.",
+  "e6 karesindeki vezir e5 karesindeki fili alıyor. Şimdi hem g7 hem de g3 tehdit altında.",
+  "d4 karesindeki piyon e5 karesindeki veziri alıyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Sessiz hamle · 3",
+  "8/6r1/1pB4p/1P5K/6P1/6kP/8/8 w - - 11 45",
+  "h5h6 g7g8 g4g5 g3f4 g5g6",
+  "Her güçlü hamle şah çekmez. Tehdit yaratan sakin bir hamle de ara.",
+  "h5 karesindeki şah h6 karesindeki piyonu alıyor. Şimdi g7 karesindeki taş tehdit altında.",
+  "g7 karesindeki kale g8 karesine gidiyor.",
+  "g4 karesindeki piyon g5 karesine gidiyor.",
+  "g3 karesindeki şah f4 karesine gidiyor.",
+  "g5 karesindeki piyon g6 karesine gidiyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Sessiz hamle · 4",
+  "8/5k2/8/2N1p1p1/1P2Pn1p/2P2P1P/5RPK/1r6 b - - 5 37",
+  "f4h5 g2g3 h4g3 h2g2 g3f2",
+  "Her güçlü hamle şah çekmez. Tehdit yaratan sakin bir hamle de ara.",
+  "f4 karesindeki at h5 karesine gidiyor.",
+  "g2 karesindeki piyon g3 karesine gidiyor.",
+  "h4 karesindeki piyon g3 karesindeki piyonu alıyor ve şah çekiyor. Tek bir cevap var.",
+  "h2 karesindeki şah g2 karesine gidiyor.",
+  "g3 karesindeki piyon f2 karesindeki kaleyi alıyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Sessiz hamle · 5",
+  "8/3k4/2R5/pP2b2p/P2p4/2p2P2/5K2/8 b - - 1 51",
+  "h5h4 f3f4 e5f4",
+  "Her güçlü hamle şah çekmez. Tehdit yaratan sakin bir hamle de ara.",
+  "h5 karesindeki piyon h4 karesine gidiyor.",
+  "f3 karesindeki piyon f4 karesine gidiyor. Şimdi e5 karesindeki taş tehdit altında.",
+  "e5 karesindeki fil f4 karesindeki piyonu alıyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Feda · 1",
+  "r5k1/6Bp/p1p3p1/2Nb2q1/2pQ4/5r2/PP4PP/R3R1K1 b - - 0 23",
+  "f3f1 e1f1 g5g2",
+  "Bir taş vermek bazen daha büyük bir kazanç getirir. Son hamleye kadar hesapla.",
+  "f3 karesindeki kale f1 karesine gidiyor ve şah çekiyor. Bir de e1 karesine bak. Aynı taş oraya da saldırıyor.",
+  "e1 karesindeki kale f1 karesindeki kaleyi alıyor.",
+  "g5 karesindeki vezir g2 karesindeki piyonu alıyor. Şah mat!"
+ ],
+ [
+  "Feda · 2",
+  "3r2k1/pp5p/5ppP/3q4/8/1Q6/P4PP1/R5K1 w - - 6 31",
+  "a1d1 d5b3 d1d8 g8f7 a2b3",
+  "Bir taş vermek bazen daha büyük bir kazanç getirir. Son hamleye kadar hesapla.",
+  "a1 karesindeki kale d1 karesine gidiyor. Şimdi d5 karesindeki taş tehdit altında.",
+  "d5 karesindeki vezir b3 karesindeki veziri alıyor. Şimdi d1 karesindeki taş tehdit altında.",
+  "d1 karesindeki kale d8 karesindeki kaleyi alıyor ve şah çekiyor. Tek bir cevap var.",
+  "g8 karesindeki şah f7 karesine gidiyor.",
+  "a2 karesindeki piyon b3 karesindeki veziri alıyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Feda · 3",
+  "r1k1r3/R5pp/p1p1Bb2/1p2N3/n7/2P5/1P3PPP/4R1K1 b - - 7 22",
+  "e8e6 a7a8 c8b7",
+  "Bir taş vermek bazen daha büyük bir kazanç getirir. Son hamleye kadar hesapla.",
+  "e8 karesindeki kale e6 karesindeki fili alıyor. Şimdi e5 karesindeki taş tehdit altında.",
+  "a7 karesindeki kale a8 karesindeki kaleyi alıyor ve şah çekiyor.",
+  "c8 karesindeki şah b7 karesine gidiyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Feda · 4",
+  "2kr1b1r/pp1n1ppp/Q1p1pn2/8/4PBq1/5N2/PPP1BPPP/2KR3R w - - 8 13",
+  "a6c6 b7c6 e2a6",
+  "Bir taş vermek bazen daha büyük bir kazanç getirir. Son hamleye kadar hesapla.",
+  "a6 karesindeki vezir c6 karesindeki piyonu alıyor ve şah çekiyor. Tek bir cevap var.",
+  "b7 karesindeki piyon c6 karesindeki veziri alıyor.",
+  "e2 karesindeki fil a6 karesine gidiyor. Şah mat!"
+ ],
+ [
+  "Feda · 5",
+  "1r5r/pbn1k1b1/1p2p3/2p1Np2/6q1/2NB4/P1PBQ1PP/4RRK1 b - - 5 24",
+  "g7e5 e2g4 e5h2 g1f2 f5g4",
+  "Bir taş vermek bazen daha büyük bir kazanç getirir. Son hamleye kadar hesapla.",
+  "g7 karesindeki fil e5 karesindeki atı alıyor. Şimdi c3 karesindeki taş tehdit altında.",
+  "e2 karesindeki vezir g4 karesindeki veziri alıyor.",
+  "e5 karesindeki fil h2 karesindeki piyonu alıyor ve şah çekiyor.",
+  "g1 karesindeki şah f2 karesine gidiyor.",
+  "f5 karesindeki piyon g4 karesindeki veziri alıyor. Başlangıçla karşılaştır. Kim hangi taşı kazandı? Şimdi hangi taşlar tehlikede?"
+ ],
+ [
+  "Üç hamlede mat · 1",
+  "6k1/pb1p1pp1/1p3n1p/8/2PN1Q2/2qB1P2/P4KPP/3r4 w - - 0 21",
+  "f4b8 b7c8 b8c8 f6e8 c8e8",
+  "Rakibin kaçabileceği kareleri say. Her şahtan sonra hangi kareler kapanıyor?",
+  "f4 karesindeki vezir b8 karesine gidiyor ve şah çekiyor. Bir de b7 karesine bak. Aynı taş oraya da saldırıyor.",
+  "b7 karesindeki fil c8 karesine gidiyor.",
+  "b8 karesindeki vezir c8 karesindeki fili alıyor ve şah çekiyor. Tek bir cevap var.",
+  "f6 karesindeki at e8 karesine gidiyor.",
+  "c8 karesindeki vezir e8 karesindeki atı alıyor. Şah mat!"
+ ],
+ [
+  "Üç hamlede mat · 2",
+  "8/6r1/p2p1k1p/1pP1b1p1/4P1K1/P4P1P/5P2/1R1R4 b - - 0 34",
+  "h6h5 g4h5 g7h7 h5g4 h7h4",
+  "Rakibin kaçabileceği kareleri say. Her şahtan sonra hangi kareler kapanıyor?",
+  "h6 karesindeki piyon h5 karesine gidiyor ve şah çekiyor. Tek bir cevap var.",
+  "g4 karesindeki şah h5 karesindeki piyonu alıyor.",
+  "g7 karesindeki kale h7 karesine gidiyor ve şah çekiyor. Tek bir cevap var.",
+  "h5 karesindeki şah g4 karesine gidiyor.",
+  "h7 karesindeki kale h4 karesine gidiyor. Şah mat!"
+ ],
+ [
+  "Üç hamlede mat · 3",
+  "5r1k/7p/4QppP/2pPR3/8/4P3/1q3PPK/r7 w - - 2 29",
+  "e6f6 f8f6 e5e8 f6f8 e8f8",
+  "Rakibin kaçabileceği kareleri say. Her şahtan sonra hangi kareler kapanıyor?",
+  "e6 karesindeki vezir f6 karesindeki piyonu alıyor ve şah çekiyor. Bir de f8 karesine bak. Aynı taş oraya da saldırıyor.",
+  "f8 karesindeki kale f6 karesindeki veziri alıyor.",
+  "e5 karesindeki kale e8 karesine gidiyor ve şah çekiyor. Tek bir cevap var.",
+  "f6 karesindeki kale f8 karesine gidiyor. Şimdi e8 karesindeki taş tehdit altında.",
+  "e8 karesindeki kale f8 karesindeki kaleyi alıyor. Şah mat!"
+ ],
+ [
+  "Üç hamlede mat · 4",
+  "6k1/p1b4p/1pb3r1/2p2pNQ/7P/2P1q3/PP4P1/3R1R1K b - - 2 30",
+  "c6g2 h1g2 e3g3 g2h1 g3h2",
+  "Rakibin kaçabileceği kareleri say. Her şahtan sonra hangi kareler kapanıyor?",
+  "c6 karesindeki fil g2 karesindeki piyonu alıyor ve şah çekiyor. Tek bir cevap var.",
+  "h1 karesindeki şah g2 karesindeki fili alıyor.",
+  "e3 karesindeki vezir g3 karesine gidiyor ve şah çekiyor. Tek bir cevap var.",
+  "g2 karesindeki şah h1 karesine gidiyor.",
+  "g3 karesindeki vezir h2 karesine gidiyor. Şah mat!"
+ ],
+ [
+  "Üç hamlede mat · 5",
+  "5rk1/pp5R/2n3p1/5N2/3pr3/q2B4/2PK1PP1/3R4 w - - 0 26",
+  "h7g7 g8h8 d1h1 e4h4 h1h4",
+  "Rakibin kaçabileceği kareleri say. Her şahtan sonra hangi kareler kapanıyor?",
+  "h7 karesindeki kale g7 karesine gidiyor ve şah çekiyor. Tek bir cevap var.",
+  "g8 karesindeki şah h8 karesine gidiyor. Şimdi g7 karesindeki taş tehdit altında.",
+  "d1 karesindeki kale h1 karesine gidiyor ve şah çekiyor. Tek bir cevap var.",
+  "e4 karesindeki kale h4 karesine gidiyor. Şimdi h1 karesindeki taş tehdit altında.",
+  "h1 karesindeki kale h4 karesindeki kaleyi alıyor. Şah mat!"
+ ],
+ [
+  "Morphy ve piyonların gücü",
+  "r4r2/2p2p2/b1n1pN2/p1p1P2R/2p2k2/8/PPB3PP/RN4K1 w - - 4 23",
+  "g1f2 f8g8 g2g3 g8g3 h2g3",
+  "Şaha yakın iki beyaz piyonu bul. Bakalım kaleye karşı ne yapacaklar.",
+  "Beyaz şah yaklaşıyor. Şimdi kendi piyonlarını destekliyor.",
+  "Siyah kale açık sütuna geldi. Önünde beyaz bir piyon var.",
+  "Piyon bir adım atıp şah çekiyor. Şahın kaçabileceği bir kare var mı?",
+  "Kale piyonu aldı. Ama şimdi öteki beyaz piyon kaleyi görebiliyor.",
+  "Piyon kaleyi aldı ve mat etti. Küçücük bir piyon maçı bitirdi!"
+ ],
+ [
+  "Anderssen ve iki at",
+  "2q3r1/p2knQ2/1pr1N1p1/2pp3p/6P1/1NP2R2/P4P1P/4R1K1 w - - 4 29",
+  "e6c5 c6c5 f7e7 d7c6 b3d4",
+  "İki beyaz at da aynı piyonu alabilir. Hangi atın yerinden ayrıldığını izle.",
+  "Şaha yakın olan at piyonu alıp şah çekti. Öteki at yerinde bekliyor.",
+  "Kale atı aldı. Beyaz şimdi veziriyle şah çekmeye devam edebilir.",
+  "Vezir atı alıp şah çekti. Arkadaki kalenin veziri nasıl koruduğuna bak.",
+  "Şah merkeze çıktı. Şimdi öteki atı hatırla.",
+  "At merkeze sıçradı. Şah mat! İki at bu saldırıda sırayla görev aldı."
+ ],
+ [
+  "Anderssen ve açılan yol",
+  "r5rk/1bppb2p/p3q2B/1p2P3/8/2P3R1/1P1Q2PP/5RK1 b - - 5 26",
+  "e7c5 g1h1 g8g3 h2g3 e6h3",
+  "Siyah vezir beyaz şaha yaklaşmak istiyor. Önce şahı köşeye gönderelim.",
+  "Fil çaprazdan şah çekiyor. Beyaz şah köşeye gidecek.",
+  "Şah köşede. Önündeki piyon hâlâ yolumuzu kapatıyor.",
+  "Kale rakip kaleyi aldı. Beyazın kenar piyonu kaleyi alırsa ne değişir?",
+  "Piyon yana gitti ve şahın önündeki sütun açıldı.",
+  "Vezir açık sütundan mat etti. Kaleyi vermenin amacı bu yolu açmaktı."
+ ],
+ [
+  "Vezir ile filin iş birliği",
+  "k7/2p4p/2P2pq1/b7/P2P1p2/2Pb1N2/3B3p/R1Q1K2R b - - 3 30",
+  "g6g3 e1d1 g3f3 d1e1 f3e2",
+  "Siyah filin baktığı kareleri bul. Vezir sonunda bu karelerden birini kullanacak.",
+  "Siyah vezir çaprazdan şah çekti. Beyaz şahın cevabını izle.",
+  "Şah yana kaçtı. Vezir bir taşı alırken yeniden şah çekebilir mi?",
+  "Vezir atı alıp şah çekti. Şimdi şahın gideceği kareye bak.",
+  "Beyaz şah geri döndü. Siyah filin koruduğu kareyi hatırlıyor musun?",
+  "Vezir şahın yanına geldi. Fil veziri koruduğu için şah onu alamıyor. Mat!"
+ ],
+ [
+  "Kaleye yer aç",
+  "3r2k1/p4rP1/1b1q1P2/n1p1p3/1p6/3B1NR1/P4P1P/6RK w - - 1 31",
+  "d3h7 g8h7 g3h3 h7g8 h3h8",
+  "Beyaz kalenin sağındaki boş kareye bak. Şahı bu sütuna nasıl çekebiliriz?",
+  "Fil şah çekti. Siyah şah fili alacak. Ardından kaleye bak.",
+  "Şah kenara geldi. Kale şimdi aynı sütuna geçebilir.",
+  "Kale aşağıdan şah çekiyor. Siyah şah köşeden uzaklaşacak.",
+  "Şah geri döndü. Son sıradaki boş kareyi beyaz piyon koruyor.",
+  "Kale son sıraya ulaştı. Piyonun koruduğu kaleyi şah alamıyor. Şah mat!"
+ ],
+ [
+  "Kasparov ve gizli kale",
+  "r1bq1rk1/pp4pp/2p1pb2/6BQ/8/7R/PPB2PPP/R5K1 w - - 0 20",
+  "c2h7 g8h8 h7g6 h8g8 h5h8",
+  "Beyaz vezirin arkasında bir kale var. Vezir hareket edince kalenin yolu açılacak.",
+  "Fil kenardaki piyonu alıp şah çekti. Siyah şah köşeye kaçıyor.",
+  "Şah köşeye geldi. Şimdi beyaz fil çekilirse hangi taş şah çeker?",
+  "Fil çekildi ve vezirin yolu açıldı. Bu bir açarak şah çekme örneği.",
+  "Şah geri döndü. Vezir köşeye giderse onu kim korur?",
+  "Şah mat! En başta gördüğümüz kale şimdi veziri koruyor."
+ ]
+]

@@ -1,0 +1,24 @@
+.welcome{display:grid;grid-template-columns:1.2fr 1fr;margin:8vh auto;max-width:980px;width:94%;background:white;border-radius:28px;overflow:hidden;box-shadow:0 14px 48px #17363612}
+.loginArt{padding:10%;background:#cef2df url('/scene.svg') no-repeat bottom right;background-size:100% auto;min-height:500px}
+.loginArt h1{margin-top:48px;font-size:2.45em;max-width:340px}
+.loginArt .brand{color:#0b3434;padding:0}
+.welcome section{margin:0;padding:9%;border:0}
+.welcome button,.welcome a{margin:10px auto;width:100%}
+.live{text-align:right;color:#18674d;font-size:.86em;margin:-14px 0 10px}
+progress{accent-color:#16825d;width:100%}
+.danger{color:#98242b}.chosen{color:#08654b;background:#edfaf5}
+details{padding:14px;background:#f5f9f7;border-radius:14px;margin:14px 0}
+summary{cursor:pointer;font-weight:bold}
+.gamegrid{position:relative;max-width:490px;margin:18px auto}
+.gamegrid button{position:relative}
+.gamegrid button span{position:absolute;top:1px;left:1px;font:600 2.2cqw Arial}
+.board .recent{background:#ffd573}
+.clocks{margin:12px 0;font-variant-numeric:tabular-nums}
+.clocks b,.running{padding:9px;border:1px solid #86b2aa;border-radius:9px}
+.running{background:#0b3434;color:white}
+.notation{display:inline;padding:6px}
+.award{border:6px double #937426;background:#fffdf4;text-align:center;padding:7%;margin:20px 0;color:#194439}
+.award h1{margin:30px 0;font-family:Georgia,serif;font-size:2.4em}
+section h2+div.line,section h2+div+input,section>h1{margin-top:15px}
+@media(max-width:700px){.welcome{display:block;margin:12px auto}.loginArt{min-height:180px;background-size:42% auto;padding:18px}.loginArt h1{font-size:1.6em;margin-top:15px;width:68%}.loginArt p{width:65%;font-size:.92em}.welcome section{padding:20px}.live{margin:0 0 10px}.line select{max-width:100%}.row{overflow-wrap:anywhere}}
+@media print{.certificate *{visibility:hidden}.certificate .award,.certificate .award *{visibility:visible}.certificate .award{position:absolute;inset:5% 3% auto}.certificate .cols,.certificate .live{display:none}.live{display:none}}
